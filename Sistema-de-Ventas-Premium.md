@@ -16,6 +16,3 @@ Esta capa está subdividida en dos partes.
 ### 6. DBBack
 En esta carpeta se encuentra la base de datos real, con más de 10.000 registros reales.
 ### 7. Modelo lógico de la base de datos.
-
-> Si usted va ha utilizar el sistema, porfavor informar el uso de la base de datos a _fmezacolorado@gmail.com_, por ser de mi propiedad y siendo datos reales. Gracias!.
-> Contribuya con la seguridad empresarial y la liveración de software gratuito.
